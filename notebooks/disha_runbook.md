@@ -31,7 +31,7 @@ Steps 1 and 2 together are `bash scripts/01_data.sh`.
 | `src/data/datasets.py` | PyTorch dataset and transforms; **cannot load Real World** by design |
 | `src/train/train.py` | One run: linear probe or fine-tuning, checkpoint every epoch (epoch 0 too), metrics, run info, resume, optional per-epoch hook |
 | `src/train/utils.py` | Seeding, model, checkpoint saving/loading, environment info |
-| `src/train/predict.py` | Predictions of a checkpoint on Product val/test (for Shruti's harness check) |
+| `src/train/predict.py` | Predictions of a checkpoint on Product val/test (for the evaluation-harness check) |
 | `src/train/run_all.py` | Runs the pilot or all 24 runs in the order 100 → 10 → 25 → 50; skips finished runs |
 | `src/train/select_lr.py` | Picks the LR with the lowest Product validation loss |
 | `src/train/report_runs.py` | Loss-curve figures and the training-time table |

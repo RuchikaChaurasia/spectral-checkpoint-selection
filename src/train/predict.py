@@ -1,6 +1,6 @@
 """Write predictions of one saved checkpoint on a Product split (owner: Disha).
 
-For Shruti's harness checks before the freeze, e.g. the linear-probe predictions:
+For the evaluation-harness checks before the freeze, e.g. the linear-probe predictions:
     python -m src.train.predict --run-dir checkpoints/lp_b100_s42 --epoch 12 --split val
 
 Only Product val and test are allowed. Real World scoring is done by the

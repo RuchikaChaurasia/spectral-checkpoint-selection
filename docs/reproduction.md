@@ -105,7 +105,7 @@ python -m src.extras.ablation2_patience score --selections ablation2_selections.
 
 ## 4. Main results tables and frozen selections (Disha, Nov 27 2026)
 
-**What I checked:** I re-ran two results that I did not write myself: Shruti's results tables (step 8) and Ruchika's
+**What I checked:** I re-ran two results that I did not write myself: the results tables (step 8) and Ruchika's
 frozen checkpoint selections (step 6). I used only what is in the repo and compared my output with the committed files.
 
 **How:** I made a fresh clone of the repo in Google Colab (commit `ce04b5b`) and used a normal CPU runtime. I installed
