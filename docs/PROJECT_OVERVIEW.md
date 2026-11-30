@@ -31,7 +31,7 @@ budget. We report this as a negative result.
 |---|---|---|
 | Oct 25 | Proposal submitted | Project proposal (Claude Docs) |
 | Nov 6 | Roles revised | `docs/decisions.md`, progress report Section 6 |
-| Nov 7 | Data audit, fixed split, nested label budgets, learning-rate pilot, all 24 training runs done (about 42 GPU-minutes on a Colab A100) | `notebooks/dataset_card.md`, `notebooks/disha_runbook.md`, `docs/reproduction.md` sections 1 and 2 |
+| Nov 7 | Data audit, fixed split, nested label budgets, learning-rate pilot, all 24 training runs done (about 45 GPU-minutes on a Colab A100) | `notebooks/dataset_card.md`, `notebooks/disha_runbook.md`, `docs/reproduction.md` sections 1 and 2 |
 | Nov 26 | WeightWatcher alpha for 360 checkpoints; all selections frozen; git tag `selections-frozen` (commit `8c9a7ef`) | `docs/spectral_notes.md`, `docs/runbook_ruchika.md` |
 | Nov 26 | Real World and Product-test scoring of the frozen selections; tables and figures | `results/tables/`, `results/figures/` |
 | Nov 27 | Independent re-runs of the tables, the freeze and ablation 2; dataset card; responsible-use note | `docs/reproduction.md` sections 3 and 4, `docs/responsible_use.md` |
