@@ -7,3 +7,4 @@ outputs/
 checkpoints/
 # generated example images (Real World photos; keep out of git)
 results/figures/error_examples_100*
+Commands.pdf
