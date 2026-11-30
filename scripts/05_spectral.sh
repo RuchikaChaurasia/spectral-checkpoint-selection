@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Step 5 (Ruchika): WeightWatcher alpha for every epoch of the 12 fine-tuning runs.
-# About 2 s per checkpoint on CPU, so about 12 minutes in total. Safe to re-run: finished epochs are skipped.
+# About 10 s per checkpoint on a Colab CPU, so about 1 hour in total (measured). Safe to re-run: finished epochs are skipped.
 #   bash scripts/05_spectral.sh                                  # checkpoints/ in the repo
 #   bash scripts/05_spectral.sh /content/drive/MyDrive/DeepLearning/group9/checkpoints
 set -euo pipefail

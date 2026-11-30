@@ -11,13 +11,13 @@
 ## Pipeline check on one run (ft_b100_s42, three checkpoints)
 | Epoch | Mean alpha, all 21 layers | Mean alpha, layer4 + fc | Layers fitted | Time for one checkpoint (CPU) |
 | --- | --- | --- | --- | --- |
-| 0 (new random head) | 3.637 | 4.427 | 21 of 21 | about 2 s |
-| 12 (lowest validation loss) | 3.602 | 4.281 | 21 of 21 | about 2 s |
-| 30 (last) | 3.506 | 4.415 | 21 of 21 | about 2 s |
+| 0 (new random head) | 3.637 | 4.427 | 21 of 21 | about 2 to 10 s |
+| 12 (lowest validation loss) | 3.602 | 4.281 | 21 of 21 | about 2 to 10 s |
+| 30 (last) | 3.506 | 4.415 | 21 of 21 | about 2 to 10 s |
 
 - The new, random 65-way head (`fc`) has alpha 7.87 at epoch 0 and 5.74 at epoch 30: alpha falls as the layer is trained, as the theory expects. This is the sanity check that the numbers respond to training.
 - Most backbone layers barely move in 30 epochs at learning rate 1e-4 (for example `layer1.0.conv1` 1.96, 1.95, 1.96), because they start from ImageNet weights. The largest change is `layer3.0.conv1` (6.74 to 3.91).
-- No single layer has alpha below 1.95 at any of the three epochs, and the mean over layers stays between 3.5 and 3.6. **With threshold 2.0 the pre-specified Rule W did not come close to firing on this run.** This is one run and three checkpoints; the check on all 12 runs (`scripts/05_spectral.sh`, about 12 minutes) decides whether Rule W ever fires.
+- No single layer has alpha below 1.95 at any of the three epochs, and the mean over layers stays between 3.5 and 3.6. **With threshold 2.0 the pre-specified Rule W did not come close to firing on this run.** This is one run and three checkpoints; the check on all 12 runs (`scripts/05_spectral.sh`, about 1 hour on a Colab CPU) decides whether Rule W ever fires.
 - Raw per-layer values: `results/alpha/pipeline_check_ft_b100_s42_epochs_00_12_30.csv`.
 
 ## How to run (Colab, CPU is enough)

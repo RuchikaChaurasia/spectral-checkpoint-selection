@@ -42,7 +42,7 @@ Dataset details: `notebooks/dataset_card.md`.
 | 2. Linear-probe baseline (100%, seed 42) | `bash scripts/02_baseline.sh` | `checkpoints/lp_b100_s42/`, predictions, loss curve |
 | 3. Learning-rate pilot (1e-4 vs 3e-4) | `bash scripts/03_lr_pilot.sh` | `configs/lr_choice.json` |
 | 4. All 24 runs (12 fine-tuning + 12 linear probe) | `bash scripts/04_train_all.sh` | `checkpoints/<run>/epoch_00.pt ... epoch_30.pt`, `run_info.json`, loss curves |
-| 5. WeightWatcher alpha for every epoch of the 12 fine-tuning runs (CPU, about 12 min) | `bash scripts/05_spectral.sh <checkpoints-dir>` | `results/alpha/` |
+| 5. WeightWatcher alpha for every epoch of the 12 fine-tuning runs (CPU, about 10 s per checkpoint, about 1 hour in total) | `bash scripts/05_spectral.sh <checkpoints-dir>` | `results/alpha/` |
 | 6. Freeze every selection (both rules, all ablation variants, linear probe), then commit and tag | `bash scripts/06_select_and_freeze.sh results/runs`, then `git tag -a selections-frozen` (see CONTRIBUTING.md) | `results/selections/frozen_selections.json` |
 | 7. Score the frozen selections on Real World and Product test (GPU; refuses to run without the tag) | `bash scripts/07_evaluate.sh <checkpoints-dir>` | `results/predictions/` |
 | 8. All tables and figures, including ablations 1 and 2 (CPU, about 1 min) | `bash scripts/08_make_tables.sh` | `results/tables/`, `results/figures/` |
