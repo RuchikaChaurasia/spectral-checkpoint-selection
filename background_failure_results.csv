@@ -1,0 +1,67 @@
+method,seed,class,background,n_images,recall
+Fine-tuning,42,ALL,plain,91,0.4725274725274725
+Fine-tuning,42,Batteries,plain,20,0.3
+Fine-tuning,42,Flipflops,plain,18,0.7777777777777778
+Fine-tuning,42,Knives,plain,18,0.2777777777777778
+Fine-tuning,42,Screwdriver,plain,19,0.42105263157894735
+Fine-tuning,42,Telephone,plain,16,0.625
+Fine-tuning,42,ALL,cluttered,9,0.2222222222222222
+Fine-tuning,42,Flipflops,cluttered,2,0.0
+Fine-tuning,42,Knives,cluttered,2,0.5
+Fine-tuning,42,Screwdriver,cluttered,1,1.0
+Fine-tuning,42,Telephone,cluttered,4,0.0
+Fine-tuning,123,ALL,plain,91,0.5384615384615384
+Fine-tuning,123,Batteries,plain,20,0.35
+Fine-tuning,123,Flipflops,plain,18,0.4444444444444444
+Fine-tuning,123,Knives,plain,18,0.5
+Fine-tuning,123,Screwdriver,plain,19,0.631578947368421
+Fine-tuning,123,Telephone,plain,16,0.8125
+Fine-tuning,123,ALL,cluttered,9,0.2222222222222222
+Fine-tuning,123,Flipflops,cluttered,2,0.0
+Fine-tuning,123,Knives,cluttered,2,0.0
+Fine-tuning,123,Screwdriver,cluttered,1,1.0
+Fine-tuning,123,Telephone,cluttered,4,0.25
+Fine-tuning,999,ALL,plain,91,0.46153846153846156
+Fine-tuning,999,Batteries,plain,20,0.35
+Fine-tuning,999,Flipflops,plain,18,0.6666666666666666
+Fine-tuning,999,Knives,plain,18,0.16666666666666666
+Fine-tuning,999,Screwdriver,plain,19,0.42105263157894735
+Fine-tuning,999,Telephone,plain,16,0.75
+Fine-tuning,999,ALL,cluttered,9,0.3333333333333333
+Fine-tuning,999,Flipflops,cluttered,2,0.5
+Fine-tuning,999,Knives,cluttered,2,0.0
+Fine-tuning,999,Screwdriver,cluttered,1,1.0
+Fine-tuning,999,Telephone,cluttered,4,0.25
+Linear probe,42,ALL,plain,91,0.7912087912087912
+Linear probe,42,Batteries,plain,20,0.75
+Linear probe,42,Flipflops,plain,18,1.0
+Linear probe,42,Knives,plain,18,0.6111111111111112
+Linear probe,42,Screwdriver,plain,19,0.7368421052631579
+Linear probe,42,Telephone,plain,16,0.875
+Linear probe,42,ALL,cluttered,9,0.5555555555555556
+Linear probe,42,Flipflops,cluttered,2,0.5
+Linear probe,42,Knives,cluttered,2,1.0
+Linear probe,42,Screwdriver,cluttered,1,1.0
+Linear probe,42,Telephone,cluttered,4,0.25
+Linear probe,123,ALL,plain,91,0.7582417582417582
+Linear probe,123,Batteries,plain,20,0.65
+Linear probe,123,Flipflops,plain,18,0.8888888888888888
+Linear probe,123,Knives,plain,18,0.6111111111111112
+Linear probe,123,Screwdriver,plain,19,0.7368421052631579
+Linear probe,123,Telephone,plain,16,0.9375
+Linear probe,123,ALL,cluttered,9,0.5555555555555556
+Linear probe,123,Flipflops,cluttered,2,0.5
+Linear probe,123,Knives,cluttered,2,1.0
+Linear probe,123,Screwdriver,cluttered,1,1.0
+Linear probe,123,Telephone,cluttered,4,0.25
+Linear probe,999,ALL,plain,91,0.6593406593406593
+Linear probe,999,Batteries,plain,20,0.6
+Linear probe,999,Flipflops,plain,18,0.8333333333333334
+Linear probe,999,Knives,plain,18,0.3333333333333333
+Linear probe,999,Screwdriver,plain,19,0.7368421052631579
+Linear probe,999,Telephone,plain,16,0.8125
+Linear probe,999,ALL,cluttered,9,0.4444444444444444
+Linear probe,999,Flipflops,cluttered,2,0.5
+Linear probe,999,Knives,cluttered,2,0.5
+Linear probe,999,Screwdriver,cluttered,1,1.0
+Linear probe,999,Telephone,cluttered,4,0.25
